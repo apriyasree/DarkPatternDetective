@@ -1,0 +1,180 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+nav {
+    background-color: #1e293b;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+#home {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#home h1 {
+    font-size: 50px;
+    color: #38bdf8;
+}
+
+#home p {
+    font-size: 20px;
+    color: #cbd5e1;
+}
+#about {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #1e293b;
+}
+
+#about h2 {
+    font-size: 32px;
+    color: #38bdf8;
+}
+
+#about p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: auto;
+}
+#scanner {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#scanner h2 {
+    font-size: 35px;
+    color: #38bdf8;
+}
+
+#scanner p {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+#userInput {
+    width: 60%;
+    height: 120px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #38bdf8;
+    background-color: #1e293b;
+    color: white;
+    font-size: 16px;
+}
+
+#scanBtn {
+    padding: 12px 30px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#scanBtn:hover {
+    background-color: #0ea5e9;
+}
+#clearBtn {
+    background-color: #475569;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#clearBtn:hover {
+    background-color: #64748b;
+}
+#awareness {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #1e293b;
+}
+
+#awareness h2 {
+    color: #38bdf8;
+    font-size: 35px;
+}
+
+#awareness div {
+    display: inline-block;
+    background-color: #0f172a;
+    padding: 25px;
+    margin: 15px;
+    width: 250px;
+    border-radius: 12px;
+    vertical-align: top;
+}
+
+#awareness h3 {
+    color: #38bdf8;
+}
+
+#awareness p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+@media (max-width: 768px) {
+
+    #home h1 {
+        font-size: 35px;
+    }
+
+    #userInput {
+        width: 85%;
+    }
+
+    #awareness div {
+        width: 80%;
+        margin: 15px auto;
+        display: block;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 15px;
+    }
+
+}
+#result {
+    margin: 30px auto;
+    width: 70%;
+    text-align: left;
+}
+
+#result h3 {
+    color: #f87171;
+    text-align: center;
+}
+
+#result div {
+    background-color: #1e293b;
+    border-left: 5px solid #f87171;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+#result h4 {
+    color: #f87171;
+}
+
+#result p {
+    color: #cbd5e1;
+    font-size: 16px;
+}
